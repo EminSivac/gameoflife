@@ -6,7 +6,7 @@
 
         static void Main(string[] args)
         {
-            int[,] grid = new int[15, 15];
+            //int[,] grid = new int[15, 15];
             //Glider Test
             //   X  Y
             //grid[3, 1] = 1;
@@ -15,22 +15,30 @@
             //grid[2, 3] = 1;
             //grid[1, 2] = 1;
 
-            for (int i = 0; i < grid.GetLength(0); i++)
+            //for (int i = 0; i < grid.GetLength(0); i++)
+            //{
+            //    for (int j = 0; j < grid.GetLength(1); j++)
+            //    {
+            //        Random rdm = new Random();
+            //        grid[i, j] = rdm.Next(0, 2);
+            //    }
+            //}
+
+
+            int[,] grid =
             {
-                for (int j = 0; j < grid.GetLength(1); j++)
-                {
-                    Random rdm = new Random();
-                    grid[i, j] = rdm.Next(0, 2);
-                }
-            }
+                {0,0,0,0,0,0,0,0,0,0},
+                {0,0,0,0,0,0,0,0,0,0},
+                {0,0,0,1,0,0,0,0,0,0},
+                {0,0,1,1,1,0,0,0,0,0},
+                {0,0,0,1,1,0,0,0,0,0},
+                {0,0,0,0,0,0,0,0,0,0},
+                {0,0,0,0,0,0,0,0,0,0},
+                {0,0,0,0,0,0,0,0,0,0},
+                {0,0,0,0,0,0,0,0,0,0},
+                {0,0,0,0,0,0,0,0,0,0},
+            };
 
-
-            //int[,] grid = 
-            //{ 
-            //    {0,1,0},
-            //    {1,1,1},
-            //    {0,1,1}
-            //};
 
             while (true)
             {
